@@ -235,7 +235,7 @@ _TODO: Add participants_
 
   * We meet at 16:00 to get lunch before the session
   * Session is supposed to start at 17:00
-  * Shared Kebab Maria Cristina phone number _(TODO: add phone number)_
+  * Shared **Kebab Maria Claret** contact: `93 528 33 27`
 
 ### @slack
 
