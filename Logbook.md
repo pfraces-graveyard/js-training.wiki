@@ -210,11 +210,11 @@ Other attendants are welcome as listeners
 
 **v1**
 
-_(TODO: Upload image)_
+[[images/course-summary-v1.jpg]]
 
 **v2**
 
-_(TODO: Upload image)_
+[[images/course-summary-v2.jpg]]
 
 Changes:
 
