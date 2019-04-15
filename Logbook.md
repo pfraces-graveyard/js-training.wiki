@@ -125,7 +125,7 @@ _TODO: Add session contents_
 
 ### @whatsapp
 
-  * The session of Friday 12 is cancelled due to lack of participants
+  * The session of Friday 12 is cancelled due to lack of assistance
   * The session of Friday 19 is cancelled due to lack of teacher availability
   * The 2nd session is postponed until Friday 26
 
@@ -242,32 +242,14 @@ _TODO: Add session contents_
 
   * Documentation is proposed to be updated and pushed to the github repository to be reviewed
   * Documentation is expected to be in markdown format
-  * Course is closed to 4 places
   * Course summary whiteboard v1
   * Course summary whiteboard v2
 
-### @slack
-
-  * Yet another online JavaScript book: <http://speakingjs.com/>
-
-### Course is closed to 4 places
-
-Places are reserved for the ones with more attendance:
-
-  * `Alice da Costa`
-  * `Jose Fontenla`
-  * `Salvador Puglisi`
-  * `Renata Montenegro`
-
-Other attendants are welcome as listeners
-
-### Course summary whiteboard
-
-**v1**
+### Course summary v1
 
 [[images/course-summary-v1.jpg]]
 
-**v2**
+### Course summary v2
 
 [[images/course-summary-v2.jpg]]
 
@@ -335,18 +317,48 @@ _TODO: Add session contents_
 
 ### @whatsapp
 
-  * Today session is cancelled due to lack of participants
+  * Today's session is cancelled due to lack of assistance
 
 2018 November, 23
 -----------------
 
 ### 5th session (4h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Javier Luna`
+  * `Renata Montenegro`
+
+### @whatsapp
+
+  * We meet at 16:00 to get lunch before the session
+  * Session is supposed to start at 17:00
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * Loop anathomy
+  * Basic loop
+
+### Loop anathomy
+
+```
+Loop {
+  Condición
+  Bloque de sentencia
+  Incremento
+}
+```
+
+### Basic loop
+
+```js
+while (true) {              // Bucle infinito
+	if (it >= max) { break; } // Condición de salida del bucle
+	statements;               // Sentencias a ejecutar en bucle
+	it++;                     // Incremento de iterador
+}
+```
 
 ### Session: Control Flow: Loops
 
@@ -357,28 +369,67 @@ _TODO: Add session contents_
 
 ### Review session (3h)
 
-Participants:
-
   * `Jose Fontenla`
   * `David Espín`
   * `Marc Casamitjana`
 
-### @slack
+### @whatsapp
 
-_TODO: Add contents from slack_
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
 ### Session: Review
 
   * Control flow review
   * Introduction to data structures
 
-_TODO: Add session contents_
+**Arrays:**
+
+  * Collections of any length
+  * Access: square braquets, dot notation (only for attributes)
+  * Iteration: `for`, `while`
+  * Exercise: `at(arr, index)`
+  * Exercise: `sum2(a, b)`, `sumAll(arr)`
+
+**Objects:**
+
+  * Interfaces, duck typing
+  * Access: square brackets, dot notation
+  * Reflexion: `for..in`, `in` operator, `Object.keys()`
+  * Exercise: `area({ start: { x, y }, end: { x, y } })`
+  * Exercise: `keys(obj)`
+
+**Other data structures:**
+
+  * Tuples
+  * Tables
+  * Matrix
+  * Trees
+
+2018 December, 1
+----------------
+
+### @whatsapp
+
+  * Values and references
+
+### Values and references
+
+[[images/values-and-references.jpg]]
+
+2018 December, 4
+----------------
+
+### @whatsapp
+
+  * The session of December 7 is cancelled due to lack of assistance
 
 2018 December, 12
 -----------------
 
 ### @whatsapp
 
+  * Sessions are postponed until January 11 due to christmas holidays
   * `Renata Montenegro` left the group
 
 2019 January, 11
@@ -386,116 +437,233 @@ _TODO: Add session contents_
 
 ### 6th session (3h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
 
-### @slack
+### @whatsapp
 
-_TODO: Add contents from slack_
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
 ### Session: Data structures: Objects and Arrays
 
-_TODO: Add session contents_
+  * Arrays: access and iteration
+  * Objects: access and reflection
 
 2019 January, 18
 ----------------
 
 ### 7th session (3h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `David Espín`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
 
-### @slack
+### @whatsapp
 
-_TODO: Add contents from slack_
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
-### Session: Functions: `arguments`, `call`, `apply`
+### Session: Functions
 
-_TODO: Add session contents_
+  * Function statements vs function expressions
+  * Function scope vs block scope
+  * Call stack
+  * `arguments`
+  * `call` and `apply`
+  * IIFEs
 
 2019 January, 25
 ----------------
 
 ### 8th session (3h)
 
-_TODO: Add participants_
+  * `Jose Fontenla`
+  * `David Espín`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
+  * `Javier Luna`
 
-### @slack
+### @whatsapp
 
-_TODO: Add contents from slack_
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
-### Session: Functions: Scope, call stack, IIFEs
+### Session: Scope
 
-_TODO: Add session contents_
+  * Lexical scope
+  * Global scope
+  * Module scope
+  * Browser scope, HTTP static server
 
 2019 February, 1
 ----------------
 
 ### 9th session (3h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
 
-### @slack
+### @whatsapp
 
-_TODO: Add contents from slack_
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
-### Session: Recursive algorithms
+### Session: Recursion
 
   * Recursive loop
   * Factorial
   * Fibonacci
   * Tree flatten
-  
-_TODO: Add session contents_
+
+2019 February, 8
+----------------
+
+### @whatsapp
+
+  * Today's session is canceled due to business party
 
 2019 February, 15
 -----------------
 
 ### 10th session (3h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
+
+### @whatsapp
+
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * Online code editor: <https://stackblitz.com>
+  * HTML nested lists
 
-### Session: Recursive algorithms II
+### HTML nested lists
 
-  * Array iteration
+```html
+<ol>
+   <li>
+       <p>First numbered Item</p>
+       <ul>
+           <li>one thing</li>
+           <li>two things</li>
+           <li>three things</li>
+       </ul>
+   </li>
+   <li>
+       <p>Second numbered Item</p>
+       <ul>
+           <li>one thing</li>
+           <li>two things</li>
+           <li>Three things</li>
+       </ul>
+   </li>
+</ol>
+```
+
+### Session: Recursion II
+
+  * Array iteration the LISP way
   * JSON to HTML (initial implementation)
 
-_TODO: Add session contents_
+2019 February, 19
+-----------------
+
+  * The session of February 22 is cancelled due to a member request
 
 2019 March, 1
 -------------
 
 ### 11th session (3h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
+  * `David Espín`
+  * `Javier Luna`
+  * `Roberto Cámara`
+
+### @whatsapp
+
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * JavaScript HTML tree representation
 
-### Session: Recursive algorithms III
+### JavaScript HTML tree representation
 
+```js
+const appDiv = document.getElementById('app');
+appDiv.innerHTML = node2html({
+  tag: 'ul', children: [
+    { tag: 'li', children: [ 'foo' ] },
+    { tag: 'li', children: [ 'bar' ] },
+    { tag: 'li', children: [
+      'qux',
+      { tag: 'ol', children: [
+        { tag: 'li', children: [ 'foo' ] },
+        { tag: 'li', children: [ 'bar' ] },
+        { tag: 'li', children: [ 'qux' ] },
+      ]}
+    ]}
+  ]
+});
+```
+
+### Session: Recursion III
+
+  * Tree traversal
   * JSON to HTML (finished algorithm)
 
-_TODO: Add session contents_
+2019 March, 6
+-------------
+
+### @whatsapp
+
+  * Sessions are postponed 2 weeks due to heavy project workload
+  * Sessions are postponed 1 more week due to teacher's birthday
+  * Sessions are postponed 1 more week, until April 5 due to lack of assistance
 
 2019 April, 5
 -------------
 
 ### 1st Coding Dojo (4h)
 
-Participants:
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
 
-  * Alice da Costa
-  * Jose Fontenla
-  * Marc Casamitjana
-  * Jose Rodríguez
+### @whatsapp
+
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * <http://codingdojo.org/>
+  * <http://codingdojo.org/WhatIsCodingDojo/>
+  * <http://codingdojo.org/KataCatalogue/>
+  * [VS Code live share quick start](https://docs.microsoft.com/en-us/visualstudio/liveshare/quickstart/share)
 
 ### Coding Dojo: Roman Numbers Kata
 
@@ -506,12 +674,36 @@ _TODO: Add session contents_
 
 ### 12th session (3h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Marc Casamitjana`
+  * `José Rodríguez`
+
+### @whatsapp
+
+  * We meet at 17:30 to hangout before the session
+  * Session is supposed to start at 18:00
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * [Debugging current file in VS Code](https://stackoverflow.com/a/46505566)
 
 ### Session: Debugger and exception handling
 
 _TODO: Add session contents_
+
+### Basics completed!
+
+[[images/basics-completed.jpg]]
+
+2019 April, 15
+--------------
+
+### @whatsapp
+
+  * Course summary v3
+
+### Course summary v3
+
+[[images/course-summary-v3.jpg]]
