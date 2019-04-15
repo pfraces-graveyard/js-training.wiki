@@ -71,7 +71,7 @@ forked it in its own github account
 ### Resources
 
   * Slack workspace: <https://cursojavascriptsede.slack.com>
-  * Github repository: <https://github.com/pfraces-wip/curso-javascript>
+  * Github repository: <https://github.com/pfraces/js-training>
 
 ### Npm proxy
 
