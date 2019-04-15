@@ -56,11 +56,11 @@ _TODO: Add attendants_
 
 ### Slack "Curso JavaScript" workspace is created
 
-Other resources such as a forum and a shared folder were created too but at the
-end of the day we end up using only whatsapp and slack for communication
-
 A github repository "curso-javascript" is also created and all members have
 forked it in its own github account
+
+Other resources such as a forum and a shared folder were created too but at the
+end of the day we end up using only whatsapp and slack for communication
 
 ### @slack
 
