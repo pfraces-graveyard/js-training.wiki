@@ -207,7 +207,10 @@ _TODO: Add session contents_
 
 ### 3rd session (4h)
 
-_TODO: Add attendants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Renata Montenegro`
 
 ### @whatsapp
 
@@ -216,7 +219,17 @@ _TODO: Add attendants_
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * Copy by value, copy by reference
+
+### Copy by value, copy by reference
+
+**By value:**
+
+[[images/copy-by-value.jpg]]
+
+**By reference:**
+
+[[images/copy-by-reference.jpg]]
 
 ### Session: Variables and references
 
@@ -232,6 +245,10 @@ _TODO: Add session contents_
   * Course is closed to 4 places
   * Course summary whiteboard v1
   * Course summary whiteboard v2
+
+### @slack
+
+  * Yet another online JavaScript book: <http://speakingjs.com/>
 
 ### Course is closed to 4 places
 
@@ -267,7 +284,13 @@ Changes:
 
 ### 4th session (4h)
 
-_TODO: Add participants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Marc Casamitjana`
+  * `David Espín`
+  * `Javier Luna`
+  * `Renata Montenegro`
 
 ### @whatsapp
 
@@ -277,11 +300,42 @@ _TODO: Add participants_
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * Shared `ES Lint` configuration for the course
+
+### ES Lint configuration
+
+**.eslintrc.json**
+
+```json
+{
+  "extends": "eslint:recommended",
+  "parserOptions": { "ecmaVersion": 3 },
+  "env": { "commonjs": true, "mocha": true, "node": true },
+  "rules": {
+    "quotes": [ "error", "single" ],
+    "semi": [ "error", "always" ],
+    "no-console" : "off"
+  }
+}
+```
 
 ### Session: Control Flow: Branches
 
 _TODO: Add session contents_
+
+2018 November, 15
+-----------------
+
+### @slack
+
+  * [VS Code keyboard shortcuts (PDF)](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+
+2018 November, 16
+-----------------
+
+### @whatsapp
+
+  * Today session is cancelled due to lack of participants
 
 2018 November, 23
 -----------------
