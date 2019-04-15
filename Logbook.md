@@ -9,8 +9,8 @@ Logbook
 Group members:
 
   * `Pau Fracés` <pfraces@gmail.com>
-  * `Alice Da Costa` <adacostac@gmail.com>
-  * `David Espin` <loscabezonesdavid@gmail.com>
+  * `Alice da Costa` <adacostac@gmail.com>
+  * `David Espín` <loscabezonesdavid@gmail.com>
 
 ### @whatsapp
 
@@ -19,13 +19,12 @@ Group members:
 
 ### Course contents
 
-The course will cover the topics exposed on the following lectures:
+The course will cover the topics exposed on:
 
   * "Eloquent Javascript" by Marijn Haverbeke
   * "JavaScript: The Good Parts" by Douglas Crockford
   * "Async JavaScript" by Trevor Burnham
   * "JavaScript Patterns" by Stoyan Stefanov
-  * "The introduction to Reactive Programming you've been missing" by Andre Staltz
 
 2018 October, 3
 ---------------
@@ -47,7 +46,12 @@ The course will cover the topics exposed on the following lectures:
 
 ### 1st session (4h)
 
-_TODO: Add attendants_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `David Espín`
+  * `Javier Luna`
+  * `Renata Montenegro`
 
 ### @whatsapp
 
@@ -70,8 +74,8 @@ end of the day we end up using only whatsapp and slack for communication
 
 ### Resources
 
-  * Slack workspace: <https://cursojavascriptsede.slack.com>
-  * Github repository: <https://github.com/pfraces/js-training>
+  * [Slack workspace](https://cursojavascriptsede.slack.com)
+  * [Github repository](https://github.com/pfraces/js-training)
 
 ### Npm proxy
 
@@ -112,13 +116,9 @@ _TODO: Add session contents_
 
 ### @slack
 
-  * Shared recerence URLs
-
-### References
-
-  * Semantic Versioning: <https://semver.org/>
-  * Markdown: <https://daringfireball.net/projects/markdown/>
-  * Markdown cheatsheet (PDF): <https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf>
+  * [Semantic Versioning](https://semver.org/)
+  * [Markdown](https://daringfireball.net/projects/markdown/)
+  * [Markdown cheatsheet (PDF)](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 
 2018 October, 9
 ---------------
@@ -142,14 +142,17 @@ _TODO: Add session contents_
 
 ### @whatsapp
 
-  * `Marc Casamitjana` joined the group
+  * `Marc Casamitjana` joined the group _(TODO: Add email)_
 
 2018 October, 26
 ----------------
 
 ### 2nd session (4h)
 
-_TODO: Add attendats_
+  * `Alice da Costa`
+  * `Jose Fontenla`
+  * `Salvador Puglisi`
+  * `Renata Montenegro`
 
 ### @whatsapp
 
@@ -158,11 +161,46 @@ _TODO: Add attendats_
 
 ### @slack
 
-_TODO: Add contents from slack_
+  * Shared dependencies for unit testing in `node.js`
+  * Is floating point math broken?
+
+### Unit Testing dependencies
+
+```
+npm install --save-dev mocha expect.js
+```
+
+**package.json**
+
+```json
+{
+  "devDependencies": {
+    "expect.js": "^0.3.1",
+    "mocha": "^5.2.0"
+  }
+}
+```
+
+### Is floating point math broken?
+
+  * <https://stackoverflow.com/questions/588004/is-floating-point-math-broken>
+  * <https://stackoverflow.com/questions/12511057/float-sum-with-javascript>
 
 ### Session: Types, statements and expressions
 
 _TODO: Add session contents_
+
+2018 October, 28
+----------------
+
+### @slack
+
+  * [Statically vs Dynamically Typed Languages](https://android.jlelse.eu/magic-lies-here-statically-typed-vs-dynamically-typed-languages-d151c7f95e2b)
+  * [Expressions and statements](http://2ality.com/2012/09/expressions-vs-statements.html)
+
+### Statically vs Dynamically Typed Languages
+
+[[images/statically-vs-dynamically-typed.png]]
 
 2018 November, 2
 ----------------
@@ -199,7 +237,7 @@ _TODO: Add session contents_
 
 Places are reserved for the ones with more attendance:
 
-  * `Alice Da Costa`
+  * `Alice da Costa`
   * `Jose Fontenla`
   * `Salvador Puglisi`
   * `Renata Montenegro`
@@ -268,7 +306,7 @@ _TODO: Add session contents_
 Participants:
 
   * `Jose Fontenla`
-  * `David Espin`
+  * `David Espín`
   * `Marc Casamitjana`
 
 ### @slack
@@ -396,7 +434,7 @@ _TODO: Add session contents_
 
 Participants:
 
-  * Alice Da Costa
+  * Alice da Costa
   * Jose Fontenla
   * Marc Casamitjana
   * Jose Rodríguez
