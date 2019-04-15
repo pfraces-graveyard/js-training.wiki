@@ -1,5 +1,5 @@
-JavaScript Training Logbook
-===========================
+Logbook
+=======
 
 2018 September, 28
 ------------------
